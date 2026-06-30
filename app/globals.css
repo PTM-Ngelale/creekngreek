@@ -1,0 +1,97 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f4ede1;
+  color: #15110b;
+  font-family: var(--font-jost), sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #caa258;
+  color: #15110b;
+}
+
+input,
+select,
+button {
+  font-family: inherit;
+}
+input::placeholder {
+  color: #9a8e78;
+}
+a {
+  color: inherit;
+}
+
+@keyframes cngFade {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── Hover utilities ── */
+.nav-reserve:hover {
+  background: #d8b366 !important;
+}
+
+.nav-dusk:hover {
+  background: #000 !important;
+}
+
+.btn-gold:hover {
+  background: #d8b366 !important;
+}
+.btn-outline-light:hover {
+  border-color: #fbf4e7 !important;
+}
+
+.event-row {
+  transition: border-color 0.18s;
+}
+.event-row:hover {
+  border-color: rgba(201, 161, 74, 0.5) !important;
+}
+
+.event-table-btn:hover {
+  background: #caa258 !important;
+  color: #0a0a0a !important;
+}
+.vip-outline-btn:hover {
+  background: #caa258 !important;
+  color: #0a0a0a !important;
+}
+.vip-gold-btn:hover {
+  background: #d8b366 !important;
+}
+
+.social-link:hover {
+  color: #caa258 !important;
+}
+.imperial-outline:hover {
+  border-color: #c9a14a !important;
+}
+.creek-enter-link:hover {
+  opacity: 0.7;
+}
+.imperial-enter-link:hover {
+  opacity: 0.7;
+}
+.wa-btn:hover {
+  background: #d8b366 !important;
+}
