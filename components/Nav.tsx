@@ -66,17 +66,17 @@ export default function Nav() {
             height={40}
           />
 
+          <span
+            style={{
+              fontFamily: "var(--font-bodoni)",
+              fontSize: mobile ? 16 : 24,
+            }}
+          >
+            Creek'n'Greek
+          </span>
+
           {!mobile && (
             <>
-              <span
-                style={{
-                  fontFamily: "var(--font-bodoni)",
-                  fontSize: 24,
-                }}
-              >
-                Creek'n'Greek
-              </span>
-
               <span
                 style={{
                   width: 5,
